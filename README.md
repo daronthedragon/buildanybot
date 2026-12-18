@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://anybot-five.vercel.app"><img src="assets/banner.png" alt="BuildAnyBot: describe a Telegram bot, chat with it a minute later" width="100%"></a>
+  <a href="https://buildanybot.com"><img src="assets/banner.png" alt="BuildAnyBot: describe a Telegram bot, chat with it a minute later" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://anybot-five.vercel.app"><b>Build a bot</b></a> &nbsp;·&nbsp;
-  <a href="https://anybot-five.vercel.app/showcase">Find a bot</a> &nbsp;·&nbsp;
-  <a href="https://anybot-five.vercel.app/docs">Docs</a> &nbsp;·&nbsp;
+  <a href="https://buildanybot.com"><b>Build a bot</b></a> &nbsp;·&nbsp;
+  <a href="https://buildanybot.com/showcase">Find a bot</a> &nbsp;·&nbsp;
+  <a href="https://buildanybot.com/docs">Docs</a> &nbsp;·&nbsp;
   <a href="https://x.com/buildanybot">X (Twitter)</a>
 </p>
 
@@ -43,10 +43,10 @@ You sign in with a Phantom wallet, and your bots are saved to it.
 | Active timers | 3 | 200 |
 | Bot branding | BuildAnyBot | Unbranded |
 
-Full details are on the [pricing page](https://anybot-five.vercel.app/#pricing).
+Full details are on the [pricing page](https://buildanybot.com/#pricing).
 
 ## About this repository
 
-BuildAnyBot is a hosted service. This repository is its public home on GitHub and contains **no source code**. To build a bot, go to **[anybot-five.vercel.app](https://anybot-five.vercel.app)**.
+BuildAnyBot is a hosted service. This repository is its public home on GitHub and contains **no source code**. To build a bot, go to **[buildanybot.com](https://buildanybot.com)**.
 
 Follow updates on X: [@buildanybot](https://x.com/buildanybot).
