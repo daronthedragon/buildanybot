@@ -52,6 +52,7 @@ Full details are on the [pricing page](https://buildanybot.com/#pricing).
 ## What's new
 
 **23 December 2026**
+- **Better answers from your notes.** With short Knowledge notes, your bot finds the answer even when the question is in another language, or as plain as “Where are you?”.
 - **Plan tomorrow's broadcast today.** When today's is used, you can already schedule one for another day.
 - **Cleaner restores.** A bot restored from a backup no longer sends reminders whose time has passed.
 - **Inbox and credits.** A message that arrives while you open a conversation is never lost, and credits you buy always count in full toward the strongest AI.
