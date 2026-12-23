@@ -52,6 +52,8 @@ Full details are on the [pricing page](https://buildanybot.com/#pricing).
 ## What's new
 
 **23 December 2026**
+- **The strongest AI for a big change.** On a Pro bot, pay for one change with AI credits. You see the price first, and pay only if the change works.
+- **Bots keep answering while you edit them,** and a message that arrives meanwhile no longer cancels the change.
 - **Safer secret keys.** Choose the website each key is for, and it is never sent anywhere else.
 - **Fairer AI limits.** Changes to a bot are written by a faster, lighter AI. You get 5 changes a day across your Free bots, up to 100 on a Pro bot, and part of each day's AI is always kept for Pro bots and credits.
 
