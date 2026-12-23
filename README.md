@@ -30,8 +30,12 @@ You sign in with a Phantom wallet, and your bots are saved to it.
 - Timers and daily messages
 - Broadcasts to everyone who uses the bot
 - Telegram Stars payments
-- Group moderation
-- Saved data that persists between messages
+- Group tools: welcome messages, /rules and a link filter
+- Forms that ask questions and save the answers
+- AI answers from your own notes: FAQ, prices, opening hours
+- An inbox, so you can reply as your bot
+- Menus in each person's own language
+- Saved data that persists between messages, ready to download
 
 ## Plans
 
@@ -44,6 +48,25 @@ You sign in with a Phantom wallet, and your bots are saved to it.
 | Bot branding | BuildAnyBot | Unbranded |
 
 Full details are on the [pricing page](https://buildanybot.com/#pricing).
+
+## What's new
+
+**23 December 2026**
+- **Safer secret keys.** Choose the website each key is for, and it is never sent anywhere else.
+- **Fairer AI limits.** Changes to a bot are written by a faster, lighter AI. You get 5 changes a day across your Free bots, up to 100 on a Pro bot, and part of each day's AI is always kept for Pro bots and credits.
+
+**22 December 2026**
+- **Menus in more languages.** Translate a bot's menu, commands and forms with AI in one tap.
+- **Manage a bot together.** On Pro, add up to 5 wallets as editors.
+- **Backups.** Download a bot in one file and restore it as a new one.
+- **More for bot code**, steadier broadcasts, and a checkout that keeps the price it was opened at.
+
+**18 December 2026**
+- **Forms, group tools, bot health and saved replies**, all without code.
+- **Answers from your notes, data downloads, audience insights and remixes.**
+- **BuildAnyBot moved to [buildanybot.com](https://buildanybot.com)**, with a better phone experience.
+
+Every update is on the [Updates page](https://buildanybot.com/updates).
 
 ## About this repository
 
