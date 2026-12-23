@@ -52,6 +52,7 @@ Full details are on the [pricing page](https://buildanybot.com/#pricing).
 ## What's new
 
 **23 December 2026**
+- **A steadier bot page.** Listing text you are typing stays put, open conversations keep updating after your connection drops, and “Send now” and checkout buttons always respond.
 - **Better answers from your notes.** With short Knowledge notes, your bot finds the answer even when the question is in another language, or as plain as “Where are you?”.
 - **Plan tomorrow's broadcast today.** When today's is used, you can already schedule one for another day.
 - **Cleaner restores.** A bot restored from a backup no longer sends reminders whose time has passed.
