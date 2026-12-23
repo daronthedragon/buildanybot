@@ -52,6 +52,8 @@ Full details are on the [pricing page](https://buildanybot.com/#pricing).
 ## What's new
 
 **23 December 2026**
+- **Settings save the first time on busy bots,** even when someone messages the bot at that moment. The test chat works then too.
+- **Better broadcasts.** Cancelling one just as it starts really stops it, and when Telegram is slow or down, sending pauses and carries on by itself.
 - **The strongest AI for a big change.** On a Pro bot, pay for one change with AI credits. You see the price first, and pay only if the change works.
 - **Bots keep answering while you edit them,** and a message that arrives meanwhile no longer cancels the change.
 - **Safer secret keys.** Choose the website each key is for, and it is never sent anywhere else.
