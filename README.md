@@ -51,6 +51,11 @@ Full details are on the [pricing page](https://buildanybot.com/#pricing).
 
 ## What's new
 
+**24 December 2026**
+- **Payments and credits.** Extra bots you paid for are always added, and an AI answer that fails no longer costs a credit.
+- **Reminders that stay.** A reminder you snooze or set again is kept, and new reminder bots take notes of more than one line.
+- **Better on phones, clearer docs.** The docs tables fit your screen, and links to a section stop in the right place.
+
 **23 December 2026**
 - **A steadier bot page.** Listing text you are typing stays put, open conversations keep updating after your connection drops, and “Send now” and checkout buttons always respond.
 - **Better answers from your notes.** With short Knowledge notes, your bot finds the answer even when the question is in another language, or as plain as “Where are you?”.
