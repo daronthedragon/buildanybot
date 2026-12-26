@@ -51,6 +51,14 @@ Full details are on the [pricing page](https://buildanybot.com/#pricing).
 
 ## What's new
 
+**25 December 2026**
+- **Run your bot from your own Telegram.** Get form answers and inbox messages in your own chat and reply right there. Take over a conversation, or block someone.
+- **See your sales and form answers.** New cards show what your bot sold for Telegram Stars, with refunds, and what people filled in, with a spreadsheet to download.
+- **Share your bot.** A card with your link, a QR code and share buttons, and a public page for every bot on Find a bot. There are also new pages of [bot ideas by topic](https://buildanybot.com/ideas).
+- **Better broadcasts.** Add a button or a picture, and send it to yourself first. A paused bot can leave an away message.
+- **New things to ask for.** Reminders at a time of day in any time zone, group commands that check who is an admin, and long answers that arrive in full.
+- **An easier bot page.** Search for any setting, rename your bot, undo menu changes, and sign out on all devices.
+
 **24 December 2026**
 - **Payments and credits.** Extra bots you paid for are always added, and an AI answer that fails no longer costs a credit.
 - **Reminders that stay.** A reminder you snooze or set again is kept, and new reminder bots take notes of more than one line.
